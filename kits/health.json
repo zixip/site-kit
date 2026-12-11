@@ -1,0 +1,121 @@
+{
+  "kind": "health",
+  "theme": {
+    "colors": {
+      "bg": "#F6FAFA",
+      "surface": "#FFFFFF",
+      "ink": "#0F2A2E",
+      "muted": "#4F6466",
+      "brand": "#0E7C86",
+      "brand_ink": "#FFFFFF",
+      "accent": "#F2A541",
+      "line": "#DCE9EA"
+    },
+    "fonts": {
+      "query": "family=Plus+Jakarta+Sans:wght@400;600;700;800",
+      "display": "'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif",
+      "body": "'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif"
+    },
+    "main_action": "Book an appointment",
+    "sections": [
+      "hero",
+      "services (treatments)",
+      "about (the team and credentials)",
+      "visit",
+      "faq (insurance, first visit)",
+      "contact"
+    ],
+    "notes": "Never ask for medical details in the form: name, contact and preferred time only."
+  },
+  "favicon": {
+    "emoji": "🩺"
+  },
+  "order": {
+    "chosen": false,
+    "channels": [
+      {
+        "via": "whatsapp",
+        "label": "Order on WhatsApp",
+        "href": "https://wa.me/{number digits}?text={URL-encoded first line of the order}",
+        "note": "Opens a chat with the message typed out."
+      },
+      {
+        "via": "form",
+        "label": "Request a quote",
+        "href": "#contact",
+        "note": "The contact form (CRM with a follow-up) is the action; say how fast they answer."
+      },
+      {
+        "via": "call",
+        "label": "Call now",
+        "href": "tel:+{number}",
+        "note": "Phone first: the header, the hero and the mobile bar all call."
+      }
+    ]
+  },
+  "photos": [
+    {
+      "url": "https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1600&q=80",
+      "alt": "modern dental office with chair and equipment",
+      "by": "Benyamin Bohlouli",
+      "credit": "https://unsplash.com/photos/modern-dental-office-with-chair-and-equipment-e7MJLM5VGjY",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1762625570087-6d98fca29531?auto=format&fit=crop&w=1600&q=80",
+      "alt": "Modern waiting room with chairs and inspirational sign",
+      "by": "Amy Vosters",
+      "credit": "https://unsplash.com/photos/modern-waiting-room-with-chairs-and-inspirational-sign-pxOQ-P97sA8",
+      "orientation": "portrait"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1600&q=80",
+      "alt": "dental exam with mirror and tool",
+      "by": "Caroline LM",
+      "credit": "https://unsplash.com/photos/dental-exam-with-mirror-and-tool-8BkF0sTC6Uo",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1777331903190-341a3dd0441b?auto=format&fit=crop&w=1600&q=80",
+      "alt": "Dentist talking to patient in a modern dental office",
+      "by": "Harold Hisona",
+      "credit": "https://unsplash.com/photos/dentist-talking-to-patient-in-a-modern-dental-office-Bg81yWKZlMg",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&w=1600&q=80",
+      "alt": "An orange dental chair with medical equipment in a bright clinical office",
+      "by": "Atikah Akhtar",
+      "credit": "https://unsplash.com/photos/dental-chair-in-clinical-office-XJptUS8nbhs",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1600&q=80",
+      "alt": "man in white dress shirt holding black pen",
+      "by": "Caroline LM",
+      "credit": "https://unsplash.com/photos/man-in-white-dress-shirt-holding-black-pen--m-4tYmtLlI",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1771442873035-474765b40ac6?auto=format&fit=crop&w=1600&q=80",
+      "alt": "Gloved hand holding a dental implant and crown",
+      "by": "Katarzyna Zygnerska",
+      "credit": "https://unsplash.com/photos/gloved-hand-holding-a-dental-implant-and-crown-eHwRLpfHSKY",
+      "orientation": "portrait"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1677026010083-78ec7f1b84ed?auto=format&fit=crop&w=1600&q=80",
+      "alt": "a close up of a woman's mouth with white teeth",
+      "by": "Kamal Hoseinianzade",
+      "credit": "https://unsplash.com/photos/a-close-up-of-a-womans-mouth-with-white-teeth-RCQnbyQsnUg",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1771442873038-dda05b6ca447?auto=format&fit=crop&w=1600&q=80",
+      "alt": "Gloved hand holding dental examination tools",
+      "by": "Katarzyna Zygnerska",
+      "credit": "https://unsplash.com/photos/gloved-hand-holding-dental-examination-tools-98eodnv1abo",
+      "orientation": "portrait"
+    }
+  ]
+}

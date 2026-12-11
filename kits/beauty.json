@@ -1,0 +1,122 @@
+{
+  "kind": "beauty",
+  "theme": {
+    "colors": {
+      "bg": "#FBF5F2",
+      "surface": "#FFFFFF",
+      "ink": "#2A1A22",
+      "muted": "#735E66",
+      "brand": "#5B2A44",
+      "brand_ink": "#FFFFFF",
+      "accent": "#D4A373",
+      "line": "#EEDFDA"
+    },
+    "fonts": {
+      "query": "family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;600;700",
+      "display": "'Cormorant Garamond', Georgia, serif",
+      "body": "'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif"
+    },
+    "main_action": "Book now",
+    "sections": [
+      "hero",
+      "services (with prices and durations)",
+      "gallery (the work)",
+      "reviews",
+      "about",
+      "visit",
+      "contact"
+    ],
+    "notes": "The gallery sells: use the best before/after or work photos."
+  },
+  "favicon": {
+    "emoji": "💇"
+  },
+  "order": {
+    "chosen": false,
+    "channels": [
+      {
+        "via": "whatsapp",
+        "label": "Order on WhatsApp",
+        "href": "https://wa.me/{number digits}?text={URL-encoded first line of the order}",
+        "note": "Opens a chat with the message typed out."
+      },
+      {
+        "via": "call",
+        "label": "Call now",
+        "href": "tel:+{number}",
+        "note": "Phone first: the header, the hero and the mobile bar all call."
+      },
+      {
+        "via": "online",
+        "label": "Order online",
+        "href": "{the person’s checkout page, or their Zixip shop page (edit_shop) address}",
+        "note": "Their own checkout (Square, Stripe, Shopify, Toast…) or a Zixip shop whose orders go by text, WhatsApp, email or their checkout link. Delivery apps (DoorDash, Uber Eats) can sit next to it as extra links."
+      }
+    ]
+  },
+  "photos": [
+    {
+      "url": "https://images.unsplash.com/photo-1634449571010-02389ed0f9b0?auto=format&fit=crop&w=1600&q=80",
+      "alt": "a woman getting her hair cut by a hair stylist",
+      "by": "Lindsay Cash",
+      "credit": "https://unsplash.com/photos/a-woman-getting-her-hair-cut-by-a-hair-stylist-Md_DhaFsnCQ",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1761839256791-6a93f89fb8b0?auto=format&fit=crop&w=1600&q=80",
+      "alt": "Stylist drapes client with a black cape in salon",
+      "by": "Land O'Lakes, Inc.",
+      "credit": "https://unsplash.com/photos/stylist-drapes-client-with-a-black-cape-in-salon-UnSFmJCCrW0",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&w=1600&q=80",
+      "alt": "A hairstylist using a blow dryer and round brush on a client's hair",
+      "by": "Adam Winger",
+      "credit": "https://unsplash.com/photos/hairstylist-blow-drying-client-hair-FkAZqQJTbXM",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1781450090585-1a511b7066d9?auto=format&fit=crop&w=1600&q=80",
+      "alt": "A modern hair salon interior with stylish chairs and mirrors",
+      "by": "Barney Goodman",
+      "credit": "https://unsplash.com/photos/a-modern-hair-salon-interior-with-stylish-chairs-and-mirrors-_Fy7Kq0w6OI",
+      "orientation": "portrait"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=1600&q=80",
+      "alt": "A barber in a denim apron blow-drying a man's hair in a salon",
+      "by": "delfina pan",
+      "credit": "https://unsplash.com/photos/barber-blow-drying-hair-in-salon-wJoB8D3hnzc",
+      "orientation": "portrait"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1560869713-7d0a29430803?auto=format&fit=crop&w=1600&q=80",
+      "alt": "person holding gray hair curler",
+      "by": "Baylee Gramling",
+      "credit": "https://unsplash.com/photos/person-holding-gray-hair-curler-MMz03PyCOZg",
+      "orientation": "portrait"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1761839256840-7780a45b85dc?auto=format&fit=crop&w=1600&q=80",
+      "alt": "Woman in salon gives peace sign towards camera",
+      "by": "Land O'Lakes, Inc.",
+      "credit": "https://unsplash.com/photos/woman-in-salon-gives-peace-sign-towards-camera-A5xiXjyxmAU",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1595475884562-073c30d45670?auto=format&fit=crop&w=1600&q=80",
+      "alt": "Hands holding hairbrushes, scissors, and a tinting brush against a white background",
+      "by": "Adam Winger",
+      "credit": "https://unsplash.com/photos/hairdressing-tools-held-by-hands-KVVjmb3IIL8",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1773904215697-e6c21fc27ac2?auto=format&fit=crop&w=1600&q=80",
+      "alt": "Luxurious barber chairs and sinks in a dimly lit salon",
+      "by": "Unsplash contributor",
+      "credit": "https://unsplash.com/photos/luxurious-barber-chairs-and-sinks-in-a-dimly-lit-salon-fa0DqQ91dWU",
+      "orientation": "portrait"
+    }
+  ]
+}

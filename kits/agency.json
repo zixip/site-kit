@@ -1,0 +1,106 @@
+{
+  "kind": "agency",
+  "theme": {
+    "colors": {
+      "bg": "#F7F6F3",
+      "surface": "#FFFFFF",
+      "ink": "#111111",
+      "muted": "#5C5C5C",
+      "brand": "#111111",
+      "brand_ink": "#FFFFFF",
+      "accent": "#FF5A36",
+      "line": "#E5E3DE"
+    },
+    "fonts": {
+      "query": "family=Syne:wght@600;700;800&family=Inter:wght@400;600",
+      "display": "'Syne', system-ui, -apple-system, 'Segoe UI', sans-serif",
+      "body": "'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif"
+    },
+    "main_action": "Start a project",
+    "sections": [
+      "hero",
+      "gallery (case studies)",
+      "services",
+      "reviews (client logos or quotes)",
+      "contact (project brief)"
+    ],
+    "notes": "Show results of real projects; avoid generic claims."
+  },
+  "favicon": {
+    "emoji": "🚀"
+  },
+  "order": {
+    "chosen": false,
+    "channels": [
+      {
+        "via": "whatsapp",
+        "label": "Order on WhatsApp",
+        "href": "https://wa.me/{number digits}?text={URL-encoded first line of the order}",
+        "note": "Opens a chat with the message typed out."
+      },
+      {
+        "via": "form",
+        "label": "Request a quote",
+        "href": "#contact",
+        "note": "The contact form (CRM with a follow-up) is the action; say how fast they answer."
+      },
+      {
+        "via": "call",
+        "label": "Call now",
+        "href": "tel:+{number}",
+        "note": "Phone first: the header, the hero and the mobile bar all call."
+      }
+    ]
+  },
+  "photos": [
+    {
+      "url": "https://images.unsplash.com/photo-1666698809123-44e998e93f23?auto=format&fit=crop&w=1600&q=80",
+      "alt": "a group of people sitting at a table with laptops",
+      "by": "Labib Jaffar",
+      "credit": "https://unsplash.com/photos/a-group-of-people-sitting-at-a-table-with-laptops-ylx85nvunvw",
+      "orientation": "portrait"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1758873268933-e0765262e58d?auto=format&fit=crop&w=1600&q=80",
+      "alt": "Diverse team celebrates success with a huddle",
+      "by": "Vitaly Gariev",
+      "credit": "https://unsplash.com/photos/diverse-team-celebrates-success-with-a-huddle-eXe186bFR5Q",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1787647562249-cff8fdbbca5d?auto=format&fit=crop&w=1600&q=80",
+      "alt": "A man in a grey blazer standing in a colorful modern workspace",
+      "by": "Vitaly Gariev",
+      "credit": "https://unsplash.com/photos/man-in-blazer-in-modern-workspace-AJZk71b8CqM",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1787647560610-435c393752ec?auto=format&fit=crop&w=1600&q=80",
+      "alt": "A group of five people taking a selfie in a colorful modern office",
+      "by": "Vitaly Gariev",
+      "credit": "https://unsplash.com/photos/group-selfie-in-modern-office-Ya7MssLY_fg",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1758691736843-90f58dce465e?auto=format&fit=crop&w=1600&q=80",
+      "alt": "Diverse team collaborating on sticky notes",
+      "by": "Vitaly Gariev",
+      "credit": "https://unsplash.com/photos/diverse-team-collaborating-on-sticky-notes-Imk2h0pyOvo",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1758873268364-15bef4162221?auto=format&fit=crop&w=1600&q=80",
+      "alt": "Two colleagues collaborating on a laptop at a desk",
+      "by": "Vitaly Gariev",
+      "credit": "https://unsplash.com/photos/two-colleagues-collaborating-on-a-laptop-at-a-desk-tp_SwN8pC0A",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1629131726692-1accd0c53ce0?auto=format&fit=crop&w=1600&q=80",
+      "alt": "macbook pro on white table",
+      "by": "Giorgio Trovato",
+      "credit": "https://unsplash.com/photos/macbook-pro-on-white-table-8krX0HkXw8c",
+      "orientation": "landscape"
+    }
+  ]
+}

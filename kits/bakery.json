@@ -1,0 +1,115 @@
+{
+  "kind": "bakery",
+  "theme": {
+    "colors": {
+      "bg": "#F8F1E7",
+      "surface": "#FFFCF7",
+      "ink": "#2B1D14",
+      "muted": "#6F5B4B",
+      "brand": "#A4552A",
+      "brand_ink": "#FFFFFF",
+      "accent": "#E0A458",
+      "line": "#E8DCCB"
+    },
+    "fonts": {
+      "query": "family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;600;700",
+      "display": "'Fraunces', Georgia, serif",
+      "body": "'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif"
+    },
+    "main_action": "Order",
+    "sections": [
+      "hero",
+      "services (breads, pastries, coffee with prices)",
+      "about (the bakers, the process)",
+      "gallery",
+      "reviews",
+      "visit",
+      "contact (orders and events)"
+    ],
+    "notes": "Morning hours matter: put today’s hours in the hero badge."
+  },
+  "favicon": {
+    "emoji": "🥐"
+  },
+  "order": {
+    "chosen": false,
+    "channels": [
+      {
+        "via": "whatsapp",
+        "label": "Order on WhatsApp",
+        "href": "https://wa.me/{number digits}?text={URL-encoded first line of the order}",
+        "note": "Opens a chat with the message typed out."
+      },
+      {
+        "via": "call",
+        "label": "Call now",
+        "href": "tel:+{number}",
+        "note": "Phone first: the header, the hero and the mobile bar all call."
+      },
+      {
+        "via": "online",
+        "label": "Order online",
+        "href": "{the person’s checkout page, or their Zixip shop page (edit_shop) address}",
+        "note": "Their own checkout (Square, Stripe, Shopify, Toast…) or a Zixip shop whose orders go by text, WhatsApp, email or their checkout link. Delivery apps (DoorDash, Uber Eats) can sit next to it as extra links."
+      }
+    ]
+  },
+  "photos": [
+    {
+      "url": "https://images.unsplash.com/photo-1608198093002-ad4e005484ec?auto=format&fit=crop&w=1600&q=80",
+      "alt": "brown bread on brown wicker basket",
+      "by": "mohamed hassouna",
+      "credit": "https://unsplash.com/photos/brown-bread-on-brown-wicker-basket-N4gtuEZ5gWc",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1568254183919-78a4f43a2877?auto=format&fit=crop&w=1600&q=80",
+      "alt": "breads in display shelf",
+      "by": "Yeh Xintong",
+      "credit": "https://unsplash.com/photos/breads-in-display-shelf-go3DT3PpIw4",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1587241321921-91a834d6d191?auto=format&fit=crop&w=1600&q=80",
+      "alt": "man in white dress shirt standing in front of brown wooden shelf",
+      "by": "Andy Li",
+      "credit": "https://unsplash.com/photos/man-in-white-dress-shirt-standing-in-front-of-brown-wooden-shelf-RndRFJ1v1kk",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1600&q=80",
+      "alt": "Three loaves of rustic bread with sunflower seeds and wheat stalks on wood",
+      "by": "Wesual Click",
+      "credit": "https://unsplash.com/photos/rustic-bread-loaves-with-wheat-stalks-rsWZ-P9FbQ4",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1559811814-e2c57b5e69df?auto=format&fit=crop&w=1600&q=80",
+      "alt": "sliced of baked bread beside stainless steel bread knife",
+      "by": "Victoria Shes",
+      "credit": "https://unsplash.com/photos/sliced-of-baked-bread-beside-stainless-steel-bread-knife-IUk1S6n2s0o",
+      "orientation": "portrait"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1549413468-cd78edb7e75c?auto=format&fit=crop&w=1600&q=80",
+      "alt": "view of baked bread on jute",
+      "by": "Maria Orlova",
+      "credit": "https://unsplash.com/photos/view-of-baked-bread-on-jute-kU7TkW9FIJY",
+      "orientation": "portrait"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1523294587484-bae6cc870010?auto=format&fit=crop&w=1600&q=80",
+      "alt": "cookies, bread, and wheat on table",
+      "by": "Ales Krivec",
+      "credit": "https://unsplash.com/photos/cookies-bread-and-wheat-on-table-QnNqGoCnBg0",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1567042661848-7161ce446f85?auto=format&fit=crop&w=1600&q=80",
+      "alt": "person holding baked bread",
+      "by": "Mae Mu",
+      "credit": "https://unsplash.com/photos/person-holding-baked-bread-_h-2jrL9cMU",
+      "orientation": "portrait"
+    }
+  ]
+}

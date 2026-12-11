@@ -1,0 +1,122 @@
+{
+  "kind": "shop",
+  "theme": {
+    "colors": {
+      "bg": "#FFFFFF",
+      "surface": "#F6F5F2",
+      "ink": "#151515",
+      "muted": "#5F5F5F",
+      "brand": "#151515",
+      "brand_ink": "#FFFFFF",
+      "accent": "#E85D3F",
+      "line": "#E7E5E0"
+    },
+    "fonts": {
+      "query": "family=Instrument+Sans:wght@400;600;700&family=Instrument+Serif",
+      "display": "'Instrument Serif', Georgia, serif",
+      "body": "'Instrument Sans', system-ui, -apple-system, 'Segoe UI', sans-serif"
+    },
+    "main_action": "Shop now / Order",
+    "sections": [
+      "hero",
+      "services (best sellers; or live products with Zixip.attachProducts)",
+      "about",
+      "reviews",
+      "visit",
+      "faq (shipping, returns)",
+      "contact"
+    ],
+    "notes": "Products in Inventory can fill the cards live: data-zixip-products with Zixip.attachProducts()."
+  },
+  "favicon": {
+    "emoji": "🛍️"
+  },
+  "order": {
+    "chosen": false,
+    "channels": [
+      {
+        "via": "whatsapp",
+        "label": "Order on WhatsApp",
+        "href": "https://wa.me/{number digits}?text={URL-encoded first line of the order}",
+        "note": "Opens a chat with the message typed out."
+      },
+      {
+        "via": "call",
+        "label": "Call now",
+        "href": "tel:+{number}",
+        "note": "Phone first: the header, the hero and the mobile bar all call."
+      },
+      {
+        "via": "online",
+        "label": "Order online",
+        "href": "{the person’s checkout page, or their Zixip shop page (edit_shop) address}",
+        "note": "Their own checkout (Square, Stripe, Shopify, Toast…) or a Zixip shop whose orders go by text, WhatsApp, email or their checkout link. Delivery apps (DoorDash, Uber Eats) can sit next to it as extra links."
+      }
+    ]
+  },
+  "photos": [
+    {
+      "url": "https://images.unsplash.com/photo-1570857502809-08184874388e?auto=format&fit=crop&w=1600&q=80",
+      "alt": "assorted-color clothes lot",
+      "by": "Erica Zhou",
+      "credit": "https://unsplash.com/photos/assorted-color-clothes-lot-IHpUgFDn7zU",
+      "orientation": "portrait"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?auto=format&fit=crop&w=1600&q=80",
+      "alt": "clothing boutique interior with hanging racks",
+      "by": "Clark Street Mercantile",
+      "credit": "https://unsplash.com/photos/clothing-boutique-interior-with-hanging-racks-qnKhZJPKFD8",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1600&q=80",
+      "alt": "clothes store interior",
+      "by": "Clark Street Mercantile",
+      "credit": "https://unsplash.com/photos/clothes-store-interior-P3pI6xzovu0",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1621261027519-a71ac66d5a68?auto=format&fit=crop&w=1600&q=80",
+      "alt": "clothes hanged on clothes rack",
+      "by": "Valeria Odnovol",
+      "credit": "https://unsplash.com/photos/clothes-hanged-on-clothes-rack-vFcfeKAKGlg",
+      "orientation": "portrait"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1630905119003-329447458f85?auto=format&fit=crop&w=1600&q=80",
+      "alt": "clothes hanged on clothes rack",
+      "by": "A65 Design",
+      "credit": "https://unsplash.com/photos/clothes-hanged-on-clothes-rack-1eJVSUfT5yA",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1546213290-e1b492ab3eee?auto=format&fit=crop&w=1600&q=80",
+      "alt": "woman standing inside clothing area",
+      "by": "Korie Cull",
+      "credit": "https://unsplash.com/photos/woman-standing-inside-clothing-area-IzIME1jwjCY",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1555529771-122e5d9f2341?auto=format&fit=crop&w=1600&q=80",
+      "alt": "clothes inside store",
+      "by": "charlesdeluvio",
+      "credit": "https://unsplash.com/photos/clothes-inside-store--79h5kXs6Mw",
+      "orientation": "portrait"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1555529771-835f59fc5efe?auto=format&fit=crop&w=1600&q=80",
+      "alt": "assorted-color clothes hanging on metal racks",
+      "by": "charlesdeluvio",
+      "credit": "https://unsplash.com/photos/assorted-color-clothes-hanging-on-metal-racks-_4K7BwaHUGc",
+      "orientation": "portrait"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1595991209266-5ff5a3a2f008?auto=format&fit=crop&w=1600&q=80",
+      "alt": "clothes hanged on clothes rack",
+      "by": "LOGAN WEAVER | @LGNWVR",
+      "credit": "https://unsplash.com/photos/clothes-hanged-on-clothes-rack-fERtc6SsLVs",
+      "orientation": "portrait"
+    }
+  ]
+}

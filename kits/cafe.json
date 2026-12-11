@@ -1,0 +1,122 @@
+{
+  "kind": "cafe",
+  "theme": {
+    "colors": {
+      "bg": "#F5F0EA",
+      "surface": "#FFFFFF",
+      "ink": "#1F1915",
+      "muted": "#6A5F57",
+      "brand": "#3B2A20",
+      "brand_ink": "#FFFFFF",
+      "accent": "#C0814A",
+      "line": "#E4DBD1"
+    },
+    "fonts": {
+      "query": "family=Lora:wght@600;700&family=Work+Sans:wght@400;600;700",
+      "display": "'Lora', Georgia, serif",
+      "body": "'Work Sans', system-ui, -apple-system, 'Segoe UI', sans-serif"
+    },
+    "main_action": "Order ahead",
+    "sections": [
+      "hero",
+      "services (the coffee and drinks menu with prices; food if they serve it)",
+      "about (the roaster, the beans, the people)",
+      "gallery",
+      "visit (hours first: people check them on the way)",
+      "reviews",
+      "contact (orders ahead, catering, events)"
+    ],
+    "notes": "A coffee shop sells the place and the cup: photos of the room, the bar and the drinks. Today’s hours belong in the hero badge."
+  },
+  "favicon": {
+    "emoji": "☕"
+  },
+  "order": {
+    "chosen": false,
+    "channels": [
+      {
+        "via": "whatsapp",
+        "label": "Order on WhatsApp",
+        "href": "https://wa.me/{number digits}?text={URL-encoded first line of the order}",
+        "note": "Opens a chat with the message typed out."
+      },
+      {
+        "via": "call",
+        "label": "Call now",
+        "href": "tel:+{number}",
+        "note": "Phone first: the header, the hero and the mobile bar all call."
+      },
+      {
+        "via": "online",
+        "label": "Order online",
+        "href": "{the person’s checkout page, or their Zixip shop page (edit_shop) address}",
+        "note": "Their own checkout (Square, Stripe, Shopify, Toast…) or a Zixip shop whose orders go by text, WhatsApp, email or their checkout link. Delivery apps (DoorDash, Uber Eats) can sit next to it as extra links."
+      }
+    ]
+  },
+  "photos": [
+    {
+      "url": "https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=1600&q=80",
+      "alt": "people inside cafe",
+      "by": "Petr Sevcovic",
+      "credit": "https://unsplash.com/photos/people-inside-cafe-qE1jxYXiwOA",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1507915135761-41a0a222c709?auto=format&fit=crop&w=1600&q=80",
+      "alt": "person pouring cup of coffee in white ceramic cup",
+      "by": "Brooke Cagle",
+      "credit": "https://unsplash.com/photos/person-pouring-cup-of-coffee-in-white-ceramic-cup-X4RJG4aNi8o",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1517701848373-805868efd0ac?auto=format&fit=crop&w=1600&q=80",
+      "alt": "man in gray crew-neck T-shirt making cappuccino",
+      "by": "Nathan Dumlao",
+      "credit": "https://unsplash.com/photos/man-in-gray-crew-neck-t-shirt-making-cappuccino-jRPxc8VGqco",
+      "orientation": "portrait"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1770739538932-433941c1267e?auto=format&fit=crop&w=1600&q=80",
+      "alt": "Modern cafe interior with tables and chairs",
+      "by": "clement proust",
+      "credit": "https://unsplash.com/photos/modern-cafe-interior-with-tables-and-chairs-nD2kZmE6dMQ",
+      "orientation": "portrait"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1670404161009-29548c027d06?auto=format&fit=crop&w=1600&q=80",
+      "alt": "a hand holding a cup of coffee",
+      "by": "Caramel",
+      "credit": "https://unsplash.com/photos/a-hand-holding-a-cup-of-coffee-OFdqt1ECako",
+      "orientation": "portrait"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1637153468029-bd762b3a0b33?auto=format&fit=crop&w=1600&q=80",
+      "alt": "a cup of coffee sitting on top of a wooden table",
+      "by": "Nam Quach",
+      "credit": "https://unsplash.com/photos/a-cup-of-coffee-sitting-on-top-of-a-wooden-table-Ct2cfPKSnTQ",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1660144102328-68974117f580?auto=format&fit=crop&w=1600&q=80",
+      "alt": "a cup of coffee on a saucer",
+      "by": "shche_ team",
+      "credit": "https://unsplash.com/photos/a-cup-of-coffee-on-a-saucer-heKg-V9yHwc",
+      "orientation": "portrait"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1583165278997-0250ea5d72e2?auto=format&fit=crop&w=1600&q=80",
+      "alt": "clear drinking glass with brown liquid on silver and black espresso machine",
+      "by": "Nathan Dumlao",
+      "credit": "https://unsplash.com/photos/clear-drinking-glass-with-brown-liquid-on-silver-and-black-espresso-machine-dvuHNTJxIsg",
+      "orientation": "portrait"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1616388761741-a5936c6f61f6?auto=format&fit=crop&w=1600&q=80",
+      "alt": "Espresso dripping from a metal portafilter into a yellow cup",
+      "by": "Mohamed Shaffaf",
+      "credit": "https://unsplash.com/photos/espresso-dripping-from-metal-portafilter-RZJRWMnd0DM",
+      "orientation": "portrait"
+    }
+  ]
+}

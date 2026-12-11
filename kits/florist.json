@@ -1,0 +1,107 @@
+{
+  "kind": "florist",
+  "theme": {
+    "colors": {
+      "bg": "#FCF6F5",
+      "surface": "#FFFFFF",
+      "ink": "#2A2422",
+      "muted": "#6E6260",
+      "brand": "#3F6B4E",
+      "brand_ink": "#FFFFFF",
+      "accent": "#E89AA6",
+      "line": "#F0E3E0"
+    },
+    "fonts": {
+      "query": "family=Cormorant:wght@500;600;700&family=Karla:wght@400;600;700",
+      "display": "'Cormorant', Georgia, serif",
+      "body": "'Karla', system-ui, -apple-system, 'Segoe UI', sans-serif"
+    },
+    "main_action": "Order a bouquet",
+    "sections": [
+      "hero",
+      "services (bouquets and arrangements with prices)",
+      "gallery",
+      "about",
+      "visit (delivery area)",
+      "contact (orders and events)"
+    ],
+    "notes": "Same-day delivery and the cut-off time belong in the hero badge."
+  },
+  "favicon": {
+    "emoji": "💐"
+  },
+  "order": {
+    "chosen": false,
+    "channels": [
+      {
+        "via": "whatsapp",
+        "label": "Order on WhatsApp",
+        "href": "https://wa.me/{number digits}?text={URL-encoded first line of the order}",
+        "note": "Opens a chat with the message typed out."
+      },
+      {
+        "via": "call",
+        "label": "Call now",
+        "href": "tel:+{number}",
+        "note": "Phone first: the header, the hero and the mobile bar all call."
+      },
+      {
+        "via": "online",
+        "label": "Order online",
+        "href": "{the person’s checkout page, or their Zixip shop page (edit_shop) address}",
+        "note": "Their own checkout (Square, Stripe, Shopify, Toast…) or a Zixip shop whose orders go by text, WhatsApp, email or their checkout link. Delivery apps (DoorDash, Uber Eats) can sit next to it as extra links."
+      }
+    ]
+  },
+  "photos": [
+    {
+      "url": "https://images.unsplash.com/photo-1589244159943-460088ed5c92?auto=format&fit=crop&w=1600&q=80",
+      "alt": "pink flowers in gray steel bucket",
+      "by": "Alisa Anton",
+      "credit": "https://unsplash.com/photos/pink-flowers-in-gray-steel-bucket-D4Blldtly00",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1775743093104-d8e53e5ed250?auto=format&fit=crop&w=1600&q=80",
+      "alt": "A quaint flower shop facade with abundant plants and flowers",
+      "by": "Annie Spratt",
+      "credit": "https://unsplash.com/photos/a-quaint-flower-shop-facade-with-abundant-plants-and-flowers-Y36fXFrF0lw",
+      "orientation": "portrait"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1565695951564-007d8f297e48?auto=format&fit=crop&w=1600&q=80",
+      "alt": "assorted-color flower bouquet lot",
+      "by": "Cindy Chan",
+      "credit": "https://unsplash.com/photos/assorted-color-flower-bouquet-lot-1D_QE7gj4-4",
+      "orientation": "portrait"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1762424361024-766d1a44f54e?auto=format&fit=crop&w=1600&q=80",
+      "alt": "A quaint flower shop storefront on a street",
+      "by": "Unsplash contributor",
+      "credit": "https://unsplash.com/photos/a-quaint-flower-shop-storefront-on-a-street-XftaE9DAJqE",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1531058240690-006c446962d8?auto=format&fit=crop&w=1600&q=80",
+      "alt": "woman standing beside the table",
+      "by": "Ellicia",
+      "credit": "https://unsplash.com/photos/woman-standing-beside-the-table-24HcJhf0u6M",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1558861122-40aa75d3a841?auto=format&fit=crop&w=1600&q=80",
+      "alt": "ladder beside flowers",
+      "by": "Paolo Bendandi",
+      "credit": "https://unsplash.com/photos/ladder-beside-flowers-xeUvnFJI6zo",
+      "orientation": "portrait"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1582794543139-8ac9cb0f7b11?auto=format&fit=crop&w=1600&q=80",
+      "alt": "pink roses in close up photography",
+      "by": "Rikonavt",
+      "credit": "https://unsplash.com/photos/pink-roses-in-close-up-photography-oEWdQsbRVZk",
+      "orientation": "portrait"
+    }
+  ]
+}

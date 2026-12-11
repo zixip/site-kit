@@ -1,0 +1,121 @@
+{
+  "kind": "coach",
+  "theme": {
+    "colors": {
+      "bg": "#F4F4EF",
+      "surface": "#FFFFFF",
+      "ink": "#14211A",
+      "muted": "#5A665E",
+      "brand": "#1F4D3A",
+      "brand_ink": "#FFFFFF",
+      "accent": "#C6E067",
+      "line": "#E1E3DA"
+    },
+    "fonts": {
+      "query": "family=Outfit:wght@500;600;700&family=Inter:wght@400;600",
+      "display": "'Outfit', system-ui, -apple-system, 'Segoe UI', sans-serif",
+      "body": "'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif"
+    },
+    "main_action": "Book a free intro call",
+    "sections": [
+      "hero (the transformation)",
+      "services (programs and prices)",
+      "about (the coach)",
+      "reviews (results)",
+      "faq",
+      "contact"
+    ],
+    "notes": "Lead with the result clients get, then how the program works."
+  },
+  "favicon": {
+    "emoji": "🎯"
+  },
+  "order": {
+    "chosen": false,
+    "channels": [
+      {
+        "via": "whatsapp",
+        "label": "Order on WhatsApp",
+        "href": "https://wa.me/{number digits}?text={URL-encoded first line of the order}",
+        "note": "Opens a chat with the message typed out."
+      },
+      {
+        "via": "form",
+        "label": "Request a quote",
+        "href": "#contact",
+        "note": "The contact form (CRM with a follow-up) is the action; say how fast they answer."
+      },
+      {
+        "via": "call",
+        "label": "Call now",
+        "href": "tel:+{number}",
+        "note": "Phone first: the header, the hero and the mobile bar all call."
+      }
+    ]
+  },
+  "photos": [
+    {
+      "url": "https://images.unsplash.com/photo-1623874514711-0f321325f318?auto=format&fit=crop&w=1600&q=80",
+      "alt": "Weightlifting equipment and benches in a spacious industrial gym with a high ceiling",
+      "by": "Samuel Girven",
+      "credit": "https://unsplash.com/photos/gym-with-weightlifting-equipment-fqMu99l8sqo",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1689877020200-403d8542d95d?auto=format&fit=crop&w=1600&q=80",
+      "alt": "a gym filled with lots of machines and weights",
+      "by": "Ambitious Studio* | Rick Barrett",
+      "credit": "https://unsplash.com/photos/a-gym-filled-with-lots-of-machines-and-weights-1RNQ11ZODJM",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1674834727206-4bc272bfd8da?auto=format&fit=crop&w=1600&q=80",
+      "alt": "a gym with a row of exercise equipment",
+      "by": "Ambitious Studio* | Rick Barrett",
+      "credit": "https://unsplash.com/photos/a-gym-with-a-row-of-exercise-equipment-03b61PY89hs",
+      "orientation": "portrait"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1620188467120-5042ed1eb5da?auto=format&fit=crop&w=1600&q=80",
+      "alt": "a gym with a barbell and weight plates",
+      "by": "Eduardo Cano Photo Co.",
+      "credit": "https://unsplash.com/photos/a-gym-with-a-barbell-and-weight-plates-AzX5iNFYBMY",
+      "orientation": "portrait"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1604480133435-25b86862d276?auto=format&fit=crop&w=1600&q=80",
+      "alt": "man in black tank top and gray shorts holding black smartphone",
+      "by": "Total Shape",
+      "credit": "https://unsplash.com/photos/man-in-black-tank-top-and-gray-shorts-holding-black-smartphone-wXBK9JrM0iU",
+      "orientation": "portrait"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1558611848-73f7eb4001a1?auto=format&fit=crop&w=1600&q=80",
+      "alt": "barbell on rack",
+      "by": "Jelmer Assink",
+      "credit": "https://unsplash.com/photos/barbell-on-rack-gzeTjGu3b_k",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1674834727149-00812f907676?auto=format&fit=crop&w=1600&q=80",
+      "alt": "a man is doing exercises with dumbs in a gym",
+      "by": "Ambitious Studio* | Rick Barrett",
+      "credit": "https://unsplash.com/photos/a-man-is-doing-exercises-with-dumbs-in-a-gym-t9bG_FOXqMA",
+      "orientation": "portrait"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1682048682610-20a91f10b29c?auto=format&fit=crop&w=1600&q=80",
+      "alt": "a man is doing push ups on a machine",
+      "by": "Christopher Campbell",
+      "credit": "https://unsplash.com/photos/a-man-is-doing-push-ups-on-a-machine-Qn1_JCbL_04",
+      "orientation": "portrait"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1649789248266-ef1c7f744f6f?auto=format&fit=crop&w=1600&q=80",
+      "alt": "a man and a woman doing push ups with dumbbells",
+      "by": "Akram Huseyn",
+      "credit": "https://unsplash.com/photos/a-man-and-a-woman-doing-push-ups-with-dumbbells-JjdGVeUzb78",
+      "orientation": "landscape"
+    }
+  ]
+}

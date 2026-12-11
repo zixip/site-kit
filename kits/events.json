@@ -1,0 +1,121 @@
+{
+  "kind": "events",
+  "theme": {
+    "colors": {
+      "bg": "#0F0F12",
+      "surface": "#1A1A20",
+      "ink": "#F5F3F7",
+      "muted": "#A9A4B2",
+      "brand": "#E83F8B",
+      "brand_ink": "#FFFFFF",
+      "accent": "#FFD166",
+      "line": "#2C2B33"
+    },
+    "fonts": {
+      "query": "family=Bebas+Neue&family=Inter:wght@400;600;700",
+      "display": "'Bebas Neue', Impact, sans-serif",
+      "body": "'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif"
+    },
+    "main_action": "Get tickets / Reserve your date",
+    "sections": [
+      "hero (date, place, the act)",
+      "services (packages or lineup)",
+      "gallery",
+      "reviews",
+      "faq",
+      "contact"
+    ],
+    "notes": "Dark theme: keep body text #F5F3F7 on #0F0F12 for contrast."
+  },
+  "favicon": {
+    "emoji": "🎉"
+  },
+  "order": {
+    "chosen": false,
+    "channels": [
+      {
+        "via": "whatsapp",
+        "label": "Order on WhatsApp",
+        "href": "https://wa.me/{number digits}?text={URL-encoded first line of the order}",
+        "note": "Opens a chat with the message typed out."
+      },
+      {
+        "via": "call",
+        "label": "Call now",
+        "href": "tel:+{number}",
+        "note": "Phone first: the header, the hero and the mobile bar all call."
+      },
+      {
+        "via": "online",
+        "label": "Order online",
+        "href": "{the person’s checkout page, or their Zixip shop page (edit_shop) address}",
+        "note": "Their own checkout (Square, Stripe, Shopify, Toast…) or a Zixip shop whose orders go by text, WhatsApp, email or their checkout link. Delivery apps (DoorDash, Uber Eats) can sit next to it as extra links."
+      }
+    ]
+  },
+  "photos": [
+    {
+      "url": "https://images.unsplash.com/photo-1776925770664-2003a2d308be?auto=format&fit=crop&w=1600&q=80",
+      "alt": "Petco park illuminated at night with a dark sky",
+      "by": "Carlos Gregorio",
+      "credit": "https://unsplash.com/photos/petco-park-illuminated-at-night-with-a-dark-sky-xln3twdQYRQ",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1762445964939-123200d655ee?auto=format&fit=crop&w=1600&q=80",
+      "alt": "Stadium floodlight against a clear blue sky",
+      "by": "Trinayan Mohanraj",
+      "credit": "https://unsplash.com/photos/stadium-floodlight-against-a-clear-blue-sky-7uCh1IGcwjI",
+      "orientation": "portrait"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1780728955698-fd34db4b1547?auto=format&fit=crop&w=1600&q=80",
+      "alt": "Rustic wooden barn with american flag and draped string lights",
+      "by": "Troy Olson",
+      "credit": "https://unsplash.com/photos/rustic-wooden-barn-with-american-flag-and-draped-string-lights-hnYv7mv8DEQ",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1765845216367-b78f8eac3100?auto=format&fit=crop&w=1600&q=80",
+      "alt": "Illuminated modern building at night seen through window",
+      "by": "Aravind Balabhaskar",
+      "credit": "https://unsplash.com/photos/illuminated-modern-building-at-night-seen-through-window-SpJEp5wSTpU",
+      "orientation": "portrait"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1763246168991-5f7c5378f9e2?auto=format&fit=crop&w=1600&q=80",
+      "alt": "Bright lights illuminate a tent at night",
+      "by": "Fabio Sasso",
+      "credit": "https://unsplash.com/photos/bright-lights-illuminate-a-tent-at-night-MGY7hPBcVOY",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1773910353096-877423f4fe81?auto=format&fit=crop&w=1600&q=80",
+      "alt": "Stadium lights silhouetted against a cloudy sky",
+      "by": "Juan Lagunas",
+      "credit": "https://unsplash.com/photos/stadium-lights-silhouetted-against-a-cloudy-sky-aykz84Z86nE",
+      "orientation": "portrait"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1761207299315-e92ba75b0b79?auto=format&fit=crop&w=1600&q=80",
+      "alt": "Boat decorated with christmas lights at night",
+      "by": "Unsplash contributor",
+      "credit": "https://unsplash.com/photos/boat-decorated-with-christmas-lights-at-night-slMQdqOqauc",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1769170010072-3c7b84e0ac64?auto=format&fit=crop&w=1600&q=80",
+      "alt": "Tall stadium light pole against a clear blue sky",
+      "by": "Jimmy Whitson",
+      "credit": "https://unsplash.com/photos/tall-stadium-light-pole-against-a-clear-blue-sky-lJnUZPBYQzs",
+      "orientation": "portrait"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1763595226504-cc197dea1a89?auto=format&fit=crop&w=1600&q=80",
+      "alt": "Stadium floodlight against a cloudy sky",
+      "by": "wenbin sia",
+      "credit": "https://unsplash.com/photos/stadium-floodlight-against-a-cloudy-sky-ovTkMuJYH7A",
+      "orientation": "portrait"
+    }
+  ]
+}

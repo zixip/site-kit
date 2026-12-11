@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{Business}} · {{What they do}} · {{City}}</title>
+<meta name="description" content="{{One sentence: what, where, why them (under 155 characters)}}">
+<meta property="og:title" content="{{Business}}">
+<meta property="og:description" content="{{Same sentence}}">
+<meta property="og:image" content="{{Hero photo URL}}">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><text x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-size='54'>{{favicon emoji}}</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?{{fonts.query}}&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: {{bg}};          /* page */
+  --surface: {{surface}}; /* cards */
+  --ink: {{ink}};        /* text */
+  --muted: {{muted}};    /* secondary text */
+  --brand: {{brand}};    /* buttons, links */
+  --brand-ink: {{brand_ink}}; /* text on --brand */
+  --accent: {{accent}};  /* small highlights */
+  --line: {{line}};      /* hairlines */
+  --display: {{display font stack}};
+  --body: {{body font stack}};
+  --radius: 18px;
+  --max: 1160px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 var(--body); -webkit-font-smoothing: antialiased; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+h1, h2, h3 { font-family: var(--display); line-height: 1.08; margin: 0 0 .5em; letter-spacing: -0.01em; }
+h1 { font-size: clamp(2.6rem, 6.2vw, 4.6rem); }
+h2 { font-size: clamp(2rem, 4vw, 3rem); }
+h3 { font-size: 1.3rem; }
+p { margin: 0 0 1em; }
+.wrap { width: min(100% - 40px, var(--max)); margin-inline: auto; }
+.eyebrow { display: inline-block; font-size: .8rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--brand); margin-bottom: 14px; }
+.lead { font-size: 1.2rem; color: var(--muted); max-width: 36ch; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 15px 26px; border-radius: 999px; font-weight: 700; text-decoration: none; border: 2px solid var(--brand); transition: transform .15s ease, background .15s ease; }
+.btn:hover { transform: translateY(-1px); }
+.btn-primary { background: var(--brand); color: var(--brand-ink); }
+.btn-ghost { color: var(--ink); border-color: var(--line); background: transparent; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+section { padding: clamp(64px, 9vw, 120px) 0; }
+.section-head { max-width: 640px; margin-bottom: 44px; }
+
+/* Header */
+.top { position: sticky; top: 0; z-index: 20; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 72px; gap: 16px; }
+.brand { display: flex; align-items: center; gap: 10px; font-family: var(--display); font-size: 1.35rem; font-weight: 700; text-decoration: none; }
+.brand-mark { width: 36px; height: 36px; border-radius: 10px; background: var(--brand); color: var(--brand-ink); display: grid; place-items: center; font: 700 1.05rem var(--body); }
+.nav { display: flex; align-items: center; gap: 28px; }
+.nav a { text-decoration: none; font-weight: 600; color: var(--muted); }
+.nav a:hover { color: var(--ink); }
+.nav .btn { padding: 11px 20px; color: var(--brand-ink); }
+.menu-toggle { display: none; background: none; border: 1px solid var(--line); border-radius: 12px; padding: 9px 12px; font: inherit; color: var(--ink); }
+
+/* Hero */
+.hero { padding-top: clamp(40px, 6vw, 80px); }
+.hero .wrap { display: grid; grid-template-columns: 1.05fr 1fr; gap: clamp(32px, 5vw, 72px); align-items: center; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 30px 0 34px; }
+.facts { display: flex; flex-wrap: wrap; gap: 28px; padding-top: 26px; border-top: 1px solid var(--line); }
+.facts strong { display: block; font-family: var(--display); font-size: 1.6rem; }
+.facts span { color: var(--muted); font-size: .92rem; }
+.hero-photo { position: relative; }
+.hero-photo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: calc(var(--radius) * 1.6); }
+.badge { position: absolute; left: -18px; bottom: 28px; background: var(--surface); border-radius: 16px; padding: 14px 18px; box-shadow: 0 18px 40px rgb(0 0 0 / .12); font-weight: 700; display: flex; gap: 10px; align-items: center; }
+.badge .dot { width: 10px; height: 10px; border-radius: 50%; background: #22a06b; }
+
+/* Services */
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; }
+.card img { aspect-ratio: 4 / 3; object-fit: cover; width: 100%; }
+.card-body { padding: 22px 24px 26px; }
+.card-body p { color: var(--muted); margin: 0; }
+.price { margin-top: 14px; font-weight: 700; color: var(--brand); }
+
+/* About */
+.about .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 6vw, 88px); align-items: center; }
+.about img { border-radius: calc(var(--radius) * 1.4); aspect-ratio: 5 / 4; object-fit: cover; width: 100%; }
+.ticks { list-style: none; padding: 0; margin: 24px 0 0; display: grid; gap: 12px; }
+.ticks li { display: flex; gap: 12px; }
+.ticks li::before { content: "✓"; flex: none; width: 26px; height: 26px; border-radius: 50%; background: color-mix(in srgb, var(--brand) 14%, transparent); color: var(--brand); display: grid; place-items: center; font-weight: 800; font-size: .85rem; }
+
+/* Gallery */
+.gallery { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 14px; }
+.gallery img { width: 100%; height: 100%; aspect-ratio: 1; object-fit: cover; border-radius: var(--radius); }
+.gallery img:first-child { aspect-ratio: auto; grid-row: span 2; }
+
+/* Reviews */
+.alt { background: var(--surface); border-block: 1px solid var(--line); }
+.quotes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.quote { background: var(--bg); border-radius: var(--radius); padding: 28px; border: 1px solid var(--line); }
+.stars { color: var(--accent); letter-spacing: 2px; margin-bottom: 12px; }
+.quote footer { margin-top: 16px; font-weight: 700; }
+.quote footer span { display: block; font-weight: 500; color: var(--muted); font-size: .92rem; }
+
+/* Visit */
+.visit .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 32px; }
+.hours { width: 100%; border-collapse: collapse; }
+.hours td { padding: 10px 0; border-bottom: 1px solid var(--line); }
+.hours td:last-child { text-align: right; font-weight: 600; }
+
+/* FAQ */
+.faq { max-width: 800px; }
+details { border-bottom: 1px solid var(--line); padding: 20px 0; }
+summary { cursor: pointer; font-weight: 700; font-size: 1.1rem; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+summary::after { content: "+"; color: var(--brand); font-size: 1.4rem; line-height: 1; }
+details[open] summary::after { content: "–"; }
+details p { color: var(--muted); margin: 12px 0 0; }
+
+/* Contact */
+.contact .wrap { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(32px, 5vw, 72px); align-items: start; }
+.reach { display: grid; gap: 14px; margin-top: 28px; }
+.reach a { display: flex; gap: 12px; align-items: center; text-decoration: none; font-weight: 600; }
+.reach a span { width: 42px; height: 42px; border-radius: 12px; background: color-mix(in srgb, var(--brand) 12%, transparent); display: grid; place-items: center; }
+form.panel { display: grid; gap: 16px; box-shadow: 0 24px 60px rgb(0 0 0 / .07); }
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+label { display: grid; gap: 6px; font-weight: 600; font-size: .95rem; }
+input, textarea, select { font: inherit; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 12px; padding: 13px 14px; width: 100%; }
+input:focus, textarea:focus, select:focus { outline: 2px solid var(--brand); border-color: transparent; }
+textarea { min-height: 130px; resize: vertical; }
+form .btn { width: 100%; font-size: 1.05rem; cursor: pointer; }
+[data-zixip-status] { margin: 4px 0 0; font-weight: 600; color: var(--brand); }
+.fine { font-size: .85rem; color: var(--muted); margin: 0; }
+
+/* Footer */
+.foot { padding: 48px 0; border-top: 1px solid var(--line); color: var(--muted); font-size: .95rem; }
+.foot .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 18px; }
+.foot nav { display: flex; gap: 18px; }
+.foot a { text-decoration: none; }
+.mobile-cta { display: none; }
+
+@media (max-width: 900px) {
+  .hero .wrap, .about .wrap, .visit .wrap, .contact .wrap { grid-template-columns: 1fr; }
+  .cards, .quotes { grid-template-columns: 1fr; }
+  .gallery { grid-template-columns: 1fr 1fr; }
+  .gallery img:first-child { grid-column: span 2; grid-row: auto; aspect-ratio: 16 / 10; }
+  .hero-photo img { aspect-ratio: 4 / 3; }
+  .badge { left: 14px; bottom: 14px; }
+  .row { grid-template-columns: 1fr; }
+  .menu-toggle { display: block; }
+  .nav { display: none; position: absolute; inset: 72px 0 auto; flex-direction: column; align-items: stretch; gap: 0; background: var(--bg); border-bottom: 1px solid var(--line); padding: 8px 20px 20px; }
+  .nav.open { display: flex; }
+  .nav a { padding: 14px 0; border-bottom: 1px solid var(--line); }
+  .nav .btn { margin-top: 14px; }
+  .mobile-cta { display: flex; position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 30; box-shadow: 0 12px 30px rgb(0 0 0 / .2); }
+  body { padding-bottom: 84px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } }
+</style>
+</head>
+<body>
+
+<!-- SECTION: header -->
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#"><span class="brand-mark">{{Initial}}</span>{{Business}}</a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="nav">{{Menu}}</button>
+    <nav class="nav" id="nav">
+      <a href="#services">{{Services}}</a>
+      <a href="#about">{{About}}</a>
+      <a href="#visit">{{Visit}}</a>
+      <a class="btn btn-primary" href="{{Main action link}}">{{Main action}}</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- SECTION: hero (the first screen: what, where, the main action, proof) -->
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">{{Kind of business}} · {{City}}</span>
+      <h1>{{A specific promise in 4–8 words}}</h1>
+      <p class="lead">{{Who it's for, what they get, why here: 1–2 sentences}}</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="{{Main action link}}">{{Main action}}</a>
+        <a class="btn btn-ghost" href="{{Second action link: another channel, like tel:}}">{{Second action, like Call us}}</a>
+      </div>
+      <div class="facts">
+        <div><strong>{{4.9★}}</strong><span>{{reviews}}</span></div>
+        <div><strong>{{12 years}}</strong><span>{{in the neighborhood}}</span></div>
+        <div><strong>{{Same day}}</strong><span>{{service, delivery…}}</span></div>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <img src="{{Hero photo URL}}" alt="{{What the photo shows}}" width="1600" height="2000" fetchpriority="high">
+      <div class="badge"><span class="dot"></span>{{Open today · 7:00–19:00}}</div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION: services (3 or 6 cards: what people buy or book) -->
+<section id="services">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">{{Services}}</span>
+      <h2>{{What we do best}}</h2>
+      <p class="lead">{{One line about the range}}</p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <img src="{{photo}}" alt="{{alt}}" loading="lazy" width="800" height="600">
+        <div class="card-body"><h3>{{Service 1}}</h3><p>{{What service 1 is, in one or two sentences}}</p><p class="price">{{Price 1, or remove this line}}</p></div>
+      </article>
+      <article class="card">
+        <img src="{{photo}}" alt="{{alt}}" loading="lazy" width="800" height="600">
+        <div class="card-body"><h3>{{Service 2}}</h3><p>{{What service 2 is, in one or two sentences}}</p><p class="price">{{Price 2, or remove this line}}</p></div>
+      </article>
+      <article class="card">
+        <img src="{{photo}}" alt="{{alt}}" loading="lazy" width="800" height="600">
+        <div class="card-body"><h3>{{Service 3}}</h3><p>{{What service 3 is, in one or two sentences}}</p><p class="price">{{Price 3, or remove this line}}</p></div>
+      </article>
+      <!-- 3 or 6 cards -->
+    </div>
+  </div>
+</section>
+
+<!-- SECTION: about (the people and the story: why trust them) -->
+<section class="about alt" id="about">
+  <div class="wrap">
+    <img src="{{photo}}" alt="{{alt}}" loading="lazy" width="1000" height="800">
+    <div>
+      <span class="eyebrow">{{About us}}</span>
+      <h2>{{The story in one line}}</h2>
+      <p>{{Who runs it, since when, what they care about: 2–4 sentences}}</p>
+      <ul class="ticks"><li>{{Proof point 1}}</li><li>{{Proof point 2}}</li><li>{{Proof point 3}}</li></ul>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION: gallery (optional: 5 photos that show the place or the work) -->
+<section>
+  <div class="wrap gallery">
+    <img src="{{photo}}" alt="{{alt}}" loading="lazy"><img src="{{photo}}" alt="{{alt}}" loading="lazy"><img src="{{photo}}" alt="{{alt}}" loading="lazy"><img src="{{photo}}" alt="{{alt}}" loading="lazy"><img src="{{photo}}" alt="{{alt}}" loading="lazy">
+  </div>
+</section>
+
+<!-- SECTION: reviews (real words from customers; leave out if there are none) -->
+<section class="alt">
+  <div class="wrap">
+    <div class="section-head"><span class="eyebrow">{{Reviews}}</span><h2>{{What people say}}</h2></div>
+    <div class="quotes">
+      <blockquote class="quote"><div class="stars" aria-label="5 stars">★★★★★</div><p>{{Real review 1}}</p><footer>{{Reviewer 1}}<span>{{Where or when 1}}</span></footer></blockquote>
+      <blockquote class="quote"><div class="stars" aria-label="5 stars">★★★★★</div><p>{{Real review 2}}</p><footer>{{Reviewer 2}}<span>{{Where or when 2}}</span></footer></blockquote>
+      <blockquote class="quote"><div class="stars" aria-label="5 stars">★★★★★</div><p>{{Real review 3}}</p><footer>{{Reviewer 3}}<span>{{Where or when 3}}</span></footer></blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION: visit (hours, address, map link; or service area for businesses that go to the customer) -->
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="panel">
+      <h2>{{Hours}}</h2>
+      <table class="hours"><tr><td>{{Monday – Friday}}</td><td>{{7:00 – 19:00}}</td></tr><tr><td>{{Saturday}}</td><td>{{8:00 – 14:00}}</td></tr><tr><td>{{Sunday}}</td><td>{{Closed}}</td></tr></table>
+    </div>
+    <div class="panel">
+      <h2>{{Find us}}</h2>
+      <p>{{Street address, neighborhood, city}}</p>
+      <p class="fine">{{Parking, landmarks, or the area served}}</p>
+      <a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&query={{URL-encoded address}}" target="_blank" rel="noopener">{{Open in Maps}}</a>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION: faq (4–6 questions people really ask) -->
+<section>
+  <div class="wrap faq">
+    <div class="section-head"><span class="eyebrow">FAQ</span><h2>{{Questions}}</h2></div>
+    <details><summary>{{Question 1}}</summary><p>{{Answer 1}}</p></details>
+    <details><summary>{{Question 2}}</summary><p>{{Answer 2}}</p></details>
+    <details><summary>{{Question 3}}</summary><p>{{Answer 3}}</p></details>
+    <details><summary>{{Question 4}}</summary><p>{{Answer 4}}</p></details>
+  </div>
+</section>
+
+<!-- SECTION: contact (the form goes to the Zixip CRM with a follow-up; keep the input names) -->
+<section class="contact alt" id="contact">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">{{Contact}}</span>
+      <h2>{{Invitation to write}}</h2>
+      <p class="lead">{{What happens next, and how fast they answer}}</p>
+      <div class="reach">
+        <a href="{{tel:+…}}"><span>☎</span>{{Phone number}}</a>
+        <a href="{{Order channel link (order.channels)}}"><span>💬</span>{{Order channel label}}</a>
+        <a href="{{mailto:…}}"><span>✉</span>{{Email address}}</a>
+      </div>
+    </div>
+    <form class="panel" data-zixip-form data-zixip-name="{{Website}}" data-zixip-success="{{Thank-you line}}">
+      <div class="row">
+        <label>{{Name label}}<input name="name" autocomplete="name" required></label>
+        <label>{{Phone label}}<input name="phone" type="tel" autocomplete="tel"></label>
+      </div>
+      <label>{{Email label}}<input name="email" type="email" autocomplete="email" required></label>
+      <!-- Inputs named city, company, job_title, website, address, country or instagram also fill the contact's profile; other names are kept as answers labelled by their <label>. -->
+      <label>{{What do you need?}}<textarea name="message" required></textarea></label>
+      <button class="btn btn-primary" type="submit">{{Send}}</button>
+      <p class="fine">{{We answer within … · Your details stay with us}}</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<!-- SECTION: footer -->
+<footer class="foot">
+  <div class="wrap">
+    <div>© <span data-year></span> {{Business}} · {{City}}</div>
+    <nav><a href="{{instagram link}}">Instagram</a><a href="{{other link}}">{{…}}</a></nav>
+    <div>{{Photos: Unsplash}}</div>
+  </div>
+</footer>
+<a class="btn btn-primary mobile-cta" href="{{Main action link}}">{{Main action}}</a>
+
+<script src="/_zixip/sdk.js"></script>
+<script>
+  Zixip.attachForms();
+  document.querySelector('[data-year]').textContent = new Date().getFullYear();
+  const toggle = document.querySelector('.menu-toggle');
+  const nav = document.getElementById('nav');
+  toggle.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', String(open));
+  });
+  nav.addEventListener('click', (e) => { if (e.target.closest('a')) nav.classList.remove('open'); });
+</script>
+</body>
+</html>

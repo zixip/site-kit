@@ -1,0 +1,107 @@
+{
+  "kind": "nonprofit",
+  "theme": {
+    "colors": {
+      "bg": "#FBFAF5",
+      "surface": "#FFFFFF",
+      "ink": "#1C2420",
+      "muted": "#5C6660",
+      "brand": "#2E7D4F",
+      "brand_ink": "#FFFFFF",
+      "accent": "#F4B942",
+      "line": "#E6E5DC"
+    },
+    "fonts": {
+      "query": "family=Nunito:wght@400;600;700;800",
+      "display": "'Nunito', system-ui, -apple-system, 'Segoe UI', sans-serif",
+      "body": "'Nunito', system-ui, -apple-system, 'Segoe UI', sans-serif"
+    },
+    "main_action": "Donate / Volunteer",
+    "sections": [
+      "hero (the cause, the impact)",
+      "services (programs)",
+      "about",
+      "gallery",
+      "faq",
+      "contact (volunteer form)"
+    ],
+    "notes": "Numbers of real impact belong in the hero facts."
+  },
+  "favicon": {
+    "emoji": "🤝"
+  },
+  "order": {
+    "chosen": false,
+    "channels": [
+      {
+        "via": "whatsapp",
+        "label": "Order on WhatsApp",
+        "href": "https://wa.me/{number digits}?text={URL-encoded first line of the order}",
+        "note": "Opens a chat with the message typed out."
+      },
+      {
+        "via": "call",
+        "label": "Call now",
+        "href": "tel:+{number}",
+        "note": "Phone first: the header, the hero and the mobile bar all call."
+      },
+      {
+        "via": "online",
+        "label": "Order online",
+        "href": "{the person’s checkout page, or their Zixip shop page (edit_shop) address}",
+        "note": "Their own checkout (Square, Stripe, Shopify, Toast…) or a Zixip shop whose orders go by text, WhatsApp, email or their checkout link. Delivery apps (DoorDash, Uber Eats) can sit next to it as extra links."
+      }
+    ]
+  },
+  "photos": [
+    {
+      "url": "https://images.unsplash.com/photo-1557660559-42497f78035b?auto=format&fit=crop&w=1600&q=80",
+      "alt": "men and women in a fun run activity",
+      "by": "Roman Synkevych",
+      "credit": "https://unsplash.com/photos/men-and-women-in-a-fun-run-activity-5wJ2GiYSifA",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1706806595136-5afefb45da1a?auto=format&fit=crop&w=1600&q=80",
+      "alt": "a woman talking to another woman in a hospital hallway",
+      "by": "Centre for Ageing Better",
+      "credit": "https://unsplash.com/photos/a-woman-talking-to-another-woman-in-a-hospital-hallway-PuCtm8SOqLo",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1560220604-1985ebfe28b1?auto=format&fit=crop&w=1600&q=80",
+      "alt": "three men wearing yellow Volunteers shirts",
+      "by": "Rashpal Singh",
+      "credit": "https://unsplash.com/photos/three-men-wearing-yellow-volunteers-shirts-qKVSEuBT5EY",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1758599668429-121d54188b9c?auto=format&fit=crop&w=1600&q=80",
+      "alt": "Volunteers cleaning a park with blue trash bags",
+      "by": "Vitaly Gariev",
+      "credit": "https://unsplash.com/photos/volunteers-cleaning-a-park-with-blue-trash-bags-U20gjfPjtuI",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1706806595208-0e823368f240?auto=format&fit=crop&w=1600&q=80",
+      "alt": "a woman talking to another woman in a hallway",
+      "by": "Centre for Ageing Better",
+      "credit": "https://unsplash.com/photos/a-woman-talking-to-another-woman-in-a-hallway-7FHjL_TJlA8",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1706806594967-44e2b31f01d0?auto=format&fit=crop&w=1600&q=80",
+      "alt": "a woman pushing a shopping cart down a hallway",
+      "by": "Centre for Ageing Better",
+      "credit": "https://unsplash.com/photos/a-woman-pushing-a-shopping-cart-down-a-hallway-YzBSMukvJVY",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?auto=format&fit=crop&w=1600&q=80",
+      "alt": "group stacking hands in colorful sweaters",
+      "by": "Hannah Busing",
+      "credit": "https://unsplash.com/photos/group-stacking-hands-in-colorful-sweaters-Zyx1bK9mqmA",
+      "orientation": "landscape"
+    }
+  ]
+}

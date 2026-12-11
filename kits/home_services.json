@@ -1,0 +1,122 @@
+{
+  "kind": "home_services",
+  "theme": {
+    "colors": {
+      "bg": "#F5F7FA",
+      "surface": "#FFFFFF",
+      "ink": "#0F1E2E",
+      "muted": "#4F5D6B",
+      "brand": "#E8590C",
+      "brand_ink": "#FFFFFF",
+      "accent": "#0F4C81",
+      "line": "#DFE5EC"
+    },
+    "fonts": {
+      "query": "family=Archivo:wght@600;700;800&family=Inter:wght@400;600;700",
+      "display": "'Archivo', system-ui, -apple-system, 'Segoe UI', sans-serif",
+      "body": "'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif"
+    },
+    "main_action": "Get a free quote / Call now",
+    "sections": [
+      "hero (licensed, insured, response time)",
+      "services",
+      "reviews",
+      "about",
+      "visit (service area instead of an address)",
+      "faq (pricing, emergencies)",
+      "contact (quote form with service and address)"
+    ],
+    "notes": "Phone first: a tel: link in the header and the mobile bar. Show the service area, not a map pin."
+  },
+  "favicon": {
+    "emoji": "🔧"
+  },
+  "order": {
+    "chosen": false,
+    "channels": [
+      {
+        "via": "whatsapp",
+        "label": "Order on WhatsApp",
+        "href": "https://wa.me/{number digits}?text={URL-encoded first line of the order}",
+        "note": "Opens a chat with the message typed out."
+      },
+      {
+        "via": "form",
+        "label": "Request a quote",
+        "href": "#contact",
+        "note": "The contact form (CRM with a follow-up) is the action; say how fast they answer."
+      },
+      {
+        "via": "call",
+        "label": "Call now",
+        "href": "tel:+{number}",
+        "note": "Phone first: the header, the hero and the mobile bar all call."
+      }
+    ]
+  },
+  "photos": [
+    {
+      "url": "https://images.unsplash.com/photo-1676210134188-4c05dd172f89?auto=format&fit=crop&w=1600&q=80",
+      "alt": "a man working on a pipe in a wall",
+      "by": "Timur Shakerzianov",
+      "credit": "https://unsplash.com/photos/a-man-working-on-a-pipe-in-a-wall-c314Gh8dXAo",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1676210133055-eab6ef033ce3?auto=format&fit=crop&w=1600&q=80",
+      "alt": "a man working on a pipe in a cabinet",
+      "by": "Timur Shakerzianov",
+      "credit": "https://unsplash.com/photos/a-man-working-on-a-pipe-in-a-cabinet-wzIjLL4KB-4",
+      "orientation": "portrait"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1620653713380-7a34b773fef8?auto=format&fit=crop&w=1600&q=80",
+      "alt": "person holding yellow and gray hand tool",
+      "by": "Marian Florinel Condruz",
+      "credit": "https://unsplash.com/photos/person-holding-yellow-and-gray-hand-tool-C-oYJoIfgCs",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1676210134190-3f2c0d5cf58d?auto=format&fit=crop&w=1600&q=80",
+      "alt": "a man fixing a water heater in a room",
+      "by": "Timur Shakerzianov",
+      "credit": "https://unsplash.com/photos/a-man-fixing-a-water-heater-in-a-room-kxuz4YrLxSc",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1676210134050-6f12c6898395?auto=format&fit=crop&w=1600&q=80",
+      "alt": "a man in a black shirt and red gloves working on a toilet",
+      "by": "Timur Shakerzianov",
+      "credit": "https://unsplash.com/photos/a-man-in-a-black-shirt-and-red-gloves-working-on-a-toilet-VAGbjhkxg6I",
+      "orientation": "portrait"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1596394723269-b2cbca4e6313?auto=format&fit=crop&w=1600&q=80",
+      "alt": "water drop on brass pipe",
+      "by": "Elimende Inagella",
+      "credit": "https://unsplash.com/photos/water-drop-on-brass-pipe-n2ZufifTbSo",
+      "orientation": "portrait"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1580401410158-1f0b0a406762?auto=format&fit=crop&w=1600&q=80",
+      "alt": "red and silver hand tool",
+      "by": "Tekton",
+      "credit": "https://unsplash.com/photos/red-and-silver-hand-tool-Rmu0QRyZFkY",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1673870861507-d72aa6855d89?auto=format&fit=crop&w=1600&q=80",
+      "alt": "a man holding a wrench in front of a wall of tools",
+      "by": "Anton Savinov",
+      "credit": "https://unsplash.com/photos/a-man-holding-a-wrench-in-front-of-a-wall-of-tools-Cx5Lk7Rv-vE",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1737342094960-cbab12d16553?auto=format&fit=crop&w=1600&q=80",
+      "alt": "A red tiled bathroom with a chrome faucet",
+      "by": "Linus Belanger",
+      "credit": "https://unsplash.com/photos/a-red-tiled-bathroom-with-a-chrome-faucet-BNcY8Yucmgc",
+      "orientation": "landscape"
+    }
+  ]
+}

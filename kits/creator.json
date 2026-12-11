@@ -1,0 +1,120 @@
+{
+  "kind": "creator",
+  "theme": {
+    "colors": {
+      "bg": "#0D0D0D",
+      "surface": "#171717",
+      "ink": "#FAFAFA",
+      "muted": "#A3A3A3",
+      "brand": "#FAFAFA",
+      "brand_ink": "#0D0D0D",
+      "accent": "#7C5CFF",
+      "line": "#262626"
+    },
+    "fonts": {
+      "query": "family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;600",
+      "display": "'Space Grotesk', system-ui, -apple-system, 'Segoe UI', sans-serif",
+      "body": "'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif"
+    },
+    "main_action": "Work with me / Listen now",
+    "sections": [
+      "hero",
+      "gallery (the work)",
+      "services (offers, shows or releases)",
+      "about",
+      "contact (bookings and collaborations)"
+    ],
+    "notes": "A link-in-bio page on zixip.to may suit better than a full site; offer both."
+  },
+  "favicon": {
+    "emoji": "✨"
+  },
+  "order": {
+    "chosen": false,
+    "channels": [
+      {
+        "via": "whatsapp",
+        "label": "Order on WhatsApp",
+        "href": "https://wa.me/{number digits}?text={URL-encoded first line of the order}",
+        "note": "Opens a chat with the message typed out."
+      },
+      {
+        "via": "call",
+        "label": "Call now",
+        "href": "tel:+{number}",
+        "note": "Phone first: the header, the hero and the mobile bar all call."
+      },
+      {
+        "via": "online",
+        "label": "Order online",
+        "href": "{the person’s checkout page, or their Zixip shop page (edit_shop) address}",
+        "note": "Their own checkout (Square, Stripe, Shopify, Toast…) or a Zixip shop whose orders go by text, WhatsApp, email or their checkout link. Delivery apps (DoorDash, Uber Eats) can sit next to it as extra links."
+      }
+    ]
+  },
+  "photos": [
+    {
+      "url": "https://images.unsplash.com/photo-1580707221190-bd94d9087b7f?auto=format&fit=crop&w=1600&q=80",
+      "alt": "A hand holding a black camera with a large zoom lens",
+      "by": "Nathan Dumlao",
+      "credit": "https://unsplash.com/photos/camera-with-large-zoom-lens-McztPB7Uqx8",
+      "orientation": "portrait"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1636971828014-0f3493cba88a?auto=format&fit=crop&w=1600&q=80",
+      "alt": "a person typing on a keyboard next to a laptop",
+      "by": "TheRegisti",
+      "credit": "https://unsplash.com/photos/a-person-typing-on-a-keyboard-next-to-a-laptop-ziSzilQLSOM",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1664277497095-424e085175e8?auto=format&fit=crop&w=1600&q=80",
+      "alt": "a person sitting at a table",
+      "by": "Videodeck .co",
+      "credit": "https://unsplash.com/photos/a-person-sitting-at-a-table-GRUhkcD9k8o",
+      "orientation": "portrait"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1630797160666-38e8c5ba44c1?auto=format&fit=crop&w=1600&q=80",
+      "alt": "man in black jacket holding camera during daytime",
+      "by": "Andrés",
+      "credit": "https://unsplash.com/photos/man-in-black-jacket-holding-camera-during-daytime-mfWsMDdN-Ro",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1581591524425-c7e0978865fc?auto=format&fit=crop&w=1600&q=80",
+      "alt": "black nikon dslr camera on blue surface",
+      "by": "TheRegisti",
+      "credit": "https://unsplash.com/photos/black-nikon-dslr-camera-on-blue-surface-HSXIp58yPyI",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1552168324-d612d77725e3?auto=format&fit=crop&w=1600&q=80",
+      "alt": "person holding DSLR camera",
+      "by": "Julius Drost",
+      "credit": "https://unsplash.com/photos/person-holding-dslr-camera-dS-q7-zkD9c",
+      "orientation": "portrait"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1673767298248-b128f17f89af?auto=format&fit=crop&w=1600&q=80",
+      "alt": "a woman sitting in front of a laptop computer",
+      "by": "Videodeck .co",
+      "credit": "https://unsplash.com/photos/a-woman-sitting-in-front-of-a-laptop-computer-aqwHzP5qaJU",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1603574670812-d24560880210?auto=format&fit=crop&w=1600&q=80",
+      "alt": "man in blue long sleeve shirt holding black nikon dslr camera",
+      "by": "Kim Becker",
+      "credit": "https://unsplash.com/photos/man-in-blue-long-sleeve-shirt-holding-black-nikon-dslr-camera-EoCwQ5PerAs",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1621985499238-698dfd45b017?auto=format&fit=crop&w=1600&q=80",
+      "alt": "black nikon dslr camera on white table",
+      "by": "Damir Babacic",
+      "credit": "https://unsplash.com/photos/black-nikon-dslr-camera-on-white-table-UCfTPw4nyr0",
+      "orientation": "portrait"
+    }
+  ]
+}

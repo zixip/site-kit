@@ -1,0 +1,121 @@
+{
+  "kind": "professional",
+  "theme": {
+    "colors": {
+      "bg": "#FAF8F4",
+      "surface": "#FFFFFF",
+      "ink": "#16202E",
+      "muted": "#566173",
+      "brand": "#1C3A5E",
+      "brand_ink": "#FFFFFF",
+      "accent": "#B08D57",
+      "line": "#E6E1D8"
+    },
+    "fonts": {
+      "query": "family=Libre+Baskerville:wght@400;700&family=Source+Sans+3:wght@400;600;700",
+      "display": "'Libre Baskerville', Georgia, serif",
+      "body": "'Source Sans 3', system-ui, -apple-system, 'Segoe UI', sans-serif"
+    },
+    "main_action": "Book a consultation",
+    "sections": [
+      "hero",
+      "services (practice areas)",
+      "about (credentials)",
+      "reviews",
+      "faq",
+      "contact"
+    ],
+    "notes": "Credentials and how the first consultation works build trust more than photos."
+  },
+  "favicon": {
+    "emoji": "💼"
+  },
+  "order": {
+    "chosen": false,
+    "channels": [
+      {
+        "via": "whatsapp",
+        "label": "Order on WhatsApp",
+        "href": "https://wa.me/{number digits}?text={URL-encoded first line of the order}",
+        "note": "Opens a chat with the message typed out."
+      },
+      {
+        "via": "form",
+        "label": "Request a quote",
+        "href": "#contact",
+        "note": "The contact form (CRM with a follow-up) is the action; say how fast they answer."
+      },
+      {
+        "via": "call",
+        "label": "Call now",
+        "href": "tel:+{number}",
+        "note": "Phone first: the header, the hero and the mobile bar all call."
+      }
+    ]
+  },
+  "photos": [
+    {
+      "url": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1600&q=80",
+      "alt": "hallway between glass-panel doors",
+      "by": "Nastuh Abootalebi",
+      "credit": "https://unsplash.com/photos/hallway-between-glass-panel-doors-yWwob8kwOCk",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1568992687947-868a62a9f521?auto=format&fit=crop&w=1600&q=80",
+      "alt": "people sitting on chair",
+      "by": "Redd Francisco",
+      "credit": "https://unsplash.com/photos/people-sitting-on-chair-5U_28ojjgms",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=1600&q=80",
+      "alt": "book lot on black wooden shelf",
+      "by": "Giammarco Boscaro",
+      "credit": "https://unsplash.com/photos/book-lot-on-black-wooden-shelf-zeH-ljawHtg",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1479142506502-19b3a3b7ff33?auto=format&fit=crop&w=1600&q=80",
+      "alt": "books in glass bookcase",
+      "by": "Clarisse Meyer",
+      "credit": "https://unsplash.com/photos/books-in-glass-bookcase-jKU2NneZAbI",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1758518731462-d091b0b4ed0d?auto=format&fit=crop&w=1600&q=80",
+      "alt": "Business people signing a contract at a table",
+      "by": "Vitaly Gariev",
+      "credit": "https://unsplash.com/photos/business-people-signing-a-contract-at-a-table-iPheGw7_UaI",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1749648329134-75ed14f7dae5?auto=format&fit=crop&w=1600&q=80",
+      "alt": "A person types on a laptop at a desk",
+      "by": "Vinícius Marçall",
+      "credit": "https://unsplash.com/photos/a-person-types-on-a-laptop-at-a-desk-nHBfgBht998",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1755551636128-2385f552d7ec?auto=format&fit=crop&w=1600&q=80",
+      "alt": "Empty conference room with a long table and chairs",
+      "by": "Deliberately AI",
+      "credit": "https://unsplash.com/photos/empty-conference-room-with-a-long-table-and-chairs-Hve4yMucj6U",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1559510881-58b92ab35929?auto=format&fit=crop&w=1600&q=80",
+      "alt": "two men walking towards building",
+      "by": "Josip Ivanković",
+      "credit": "https://unsplash.com/photos/two-men-walking-towards-building-SHw1fvjYfbw",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1605602517229-cdbfc3dfb70c?auto=format&fit=crop&w=1600&q=80",
+      "alt": "man in white dress shirt sitting on black leather chair",
+      "by": "Steward Masweneng",
+      "credit": "https://unsplash.com/photos/man-in-white-dress-shirt-sitting-on-black-leather-chair-IvaGYGAX3jI",
+      "orientation": "portrait"
+    }
+  ]
+}

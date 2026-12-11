@@ -1,0 +1,19 @@
+{
+  "kinds": [
+    "creator",
+    "restaurant",
+    "shop",
+    "home_services",
+    "professional",
+    "health",
+    "beauty",
+    "coach",
+    "events",
+    "real_estate",
+    "agency",
+    "nonprofit",
+    "cafe",
+    "bakery",
+    "florist"
+  ]
+}

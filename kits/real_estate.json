@@ -1,0 +1,120 @@
+{
+  "kind": "real_estate",
+  "theme": {
+    "colors": {
+      "bg": "#FAFAF8",
+      "surface": "#FFFFFF",
+      "ink": "#1B1B1B",
+      "muted": "#5E5E5A",
+      "brand": "#2F3E46",
+      "brand_ink": "#FFFFFF",
+      "accent": "#B6925B",
+      "line": "#E7E6E1"
+    },
+    "fonts": {
+      "query": "family=DM+Serif+Display&family=DM+Sans:wght@400;600;700",
+      "display": "'DM Serif Display', Georgia, serif",
+      "body": "'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif"
+    },
+    "main_action": "Schedule a visit",
+    "sections": [
+      "hero",
+      "services (featured listings with price, beds, area)",
+      "about (the agent)",
+      "reviews",
+      "contact"
+    ],
+    "notes": "Listings: price, location, beds/baths/area on each card."
+  },
+  "favicon": {
+    "emoji": "🏡"
+  },
+  "order": {
+    "chosen": false,
+    "channels": [
+      {
+        "via": "whatsapp",
+        "label": "Order on WhatsApp",
+        "href": "https://wa.me/{number digits}?text={URL-encoded first line of the order}",
+        "note": "Opens a chat with the message typed out."
+      },
+      {
+        "via": "form",
+        "label": "Request a quote",
+        "href": "#contact",
+        "note": "The contact form (CRM with a follow-up) is the action; say how fast they answer."
+      },
+      {
+        "via": "call",
+        "label": "Call now",
+        "href": "tel:+{number}",
+        "note": "Phone first: the header, the hero and the mobile bar all call."
+      }
+    ]
+  },
+  "photos": [
+    {
+      "url": "https://images.unsplash.com/photo-1721815693498-cc28507c0ba2?auto=format&fit=crop&w=1600&q=80",
+      "alt": "A two story house with a lot of windows and balconies",
+      "by": "Naksha Banwao",
+      "credit": "https://unsplash.com/photos/a-two-story-house-with-a-lot-of-windows-and-balconies-3ddHcjHmiGw",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1771366260867-7e07094579d7?auto=format&fit=crop&w=1600&q=80",
+      "alt": "Modern white house with glass garage doors and plants",
+      "by": "GoodLifeConstruction",
+      "credit": "https://unsplash.com/photos/modern-white-house-with-glass-garage-doors-and-plants-MUiv6OcHoto",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1600&q=80",
+      "alt": "white and brown concrete building under blue sky during daytime",
+      "by": "Ярослав Алексеенко",
+      "credit": "https://unsplash.com/photos/white-and-brown-concrete-building-under-blue-sky-during-daytime-_TPTXZd9mOo",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1776186243408-3c0489503faa?auto=format&fit=crop&w=1600&q=80",
+      "alt": "Modern patio with outdoor seating and lush greenery",
+      "by": "Caroline Badran",
+      "credit": "https://unsplash.com/photos/modern-patio-with-outdoor-seating-and-lush-greenery-frjvtsVykcU",
+      "orientation": "portrait"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1600&q=80",
+      "alt": "white concrete building under blue sky during daytime",
+      "by": "Frames For Your Heart",
+      "credit": "https://unsplash.com/photos/white-concrete-building-under-blue-sky-during-daytime-mR1CIDduGLc",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1748063578185-3d68121b11ff?auto=format&fit=crop&w=1600&q=80",
+      "alt": "Modern house exterior glows with lights",
+      "by": "Arthur BAUDRY",
+      "credit": "https://unsplash.com/photos/modern-house-exterior-glows-with-lights-4vioYQ9Nn9Y",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1783125127199-860da9744dcc?auto=format&fit=crop&w=1600&q=80",
+      "alt": "A modern house with a swimming pool and green lawn",
+      "by": "Salvo Media LLC",
+      "credit": "https://unsplash.com/photos/a-modern-house-with-a-swimming-pool-and-green-lawn-ylzGfY-xzBY",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1706808849780-7a04fbac83ef?auto=format&fit=crop&w=1600&q=80",
+      "alt": "a modern house with a pool and lounge chairs",
+      "by": "Salman Saqib",
+      "credit": "https://unsplash.com/photos/a-modern-house-with-a-pool-and-lounge-chairs-WaC-JFfF21M",
+      "orientation": "landscape"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1757524492552-d47a66a2b63e?auto=format&fit=crop&w=1600&q=80",
+      "alt": "Modern house with large windows at dusk",
+      "by": "Michael Brown",
+      "credit": "https://unsplash.com/photos/modern-house-with-large-windows-at-dusk-cUoXTLVFQ9M",
+      "orientation": "landscape"
+    }
+  ]
+}
